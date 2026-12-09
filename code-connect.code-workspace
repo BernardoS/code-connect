@@ -1,0 +1,28 @@
+{
+  "folders": [
+    {
+      "name": "Monorepo (Root)",
+      "path": "."
+    },
+    {
+      "name": "Frontend (React + Vite)",
+      "path": "apps/web"
+    },
+    {
+      "name": "Backend (C# .NET)",
+      "path": "apps/api"
+    },
+    {
+      "name": "Backend Tests (xUnit)",
+      "path": "tests/CodeConnect.Api.Tests"
+    }
+  ],
+  "settings": {
+    "dotnet.defaultSolution": "CodeConnect.slnx",
+    "files.exclude": {
+      "**/bin": true,
+      "**/obj": true,
+      "**/node_modules": true
+    }
+  }
+}

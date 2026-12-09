@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/apps/" />
+  <Folder Name="/apps/api/">
+    <Project Path="apps/api/CodeConnect.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CodeConnect.Api.Tests/CodeConnect.Api.Tests.csproj" />
+  </Folder>
+</Solution>

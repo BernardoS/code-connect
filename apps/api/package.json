@@ -1,0 +1,14 @@
+{
+  "name": "@code-connect/api",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "dotnet watch run --non-interactive --launch-profile http",
+    "start": "dotnet run --launch-profile http",
+    "build": "dotnet build CodeConnect.Api.csproj",
+    "test": "dotnet test ../../tests/CodeConnect.Api.Tests/CodeConnect.Api.Tests.csproj",
+    "lint": "dotnet format CodeConnect.Api.csproj --verify-no-changes",
+    "format": "dotnet format CodeConnect.Api.csproj",
+    "clean": "dotnet clean CodeConnect.Api.csproj"
+  }
+}

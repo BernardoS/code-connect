@@ -1,0 +1,27 @@
+{
+  "name": "code-connect-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo CodeConnect com frontend React.js (Vite) e backend C# (.NET)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta --kill-others-on-fail \"npm run dev --workspace=@code-connect/api\" \"npm run dev --workspace=@code-connect/web\"",
+    "dev:api": "npm run dev --workspace=@code-connect/api",
+    "dev:web": "npm run dev --workspace=@code-connect/web",
+    "build": "npm run build --workspaces --if-present",
+    "build:api": "npm run build --workspace=@code-connect/api",
+    "build:web": "npm run build --workspace=@code-connect/web",
+    "test": "npm run test --workspaces --if-present",
+    "test:api": "npm run test --workspace=@code-connect/api",
+    "lint": "npm run lint --workspaces --if-present",
+    "format:api": "npm run format --workspace=@code-connect/api",
+    "restore": "dotnet restore CodeConnect.slnx",
+    "clean": "npm run clean --workspaces --if-present",
+    "check": "npm run lint && npm run build && npm run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

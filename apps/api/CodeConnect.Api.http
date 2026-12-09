@@ -1,0 +1,6 @@
+@CodeConnect.Api_HostAddress = http://localhost:5171
+
+GET {{CodeConnect.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
